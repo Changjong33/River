@@ -1,0 +1,241 @@
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-image: url(../img/패턴.webp);
+  position: relative;
+}
+.intro {
+  width: 100vw;
+  height: 100vh;
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: 5;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background-image: url(../img/intro.png);
+  background-size: cover;
+  gap: 50px;
+  font-size: 50px;
+  color: #ffffff;
+}
+.startbtn {
+  font-size: 30px;
+  padding: 20px 30px;
+  border: none;
+  border-radius: 30px;
+  cursor: pointer;
+}
+body > .mainscreen {
+  width: 20vw;
+  height: 70vh;
+}
+.mainscreen > .gamescreen {
+  width: 100%;
+  height: 50%;
+  background-image: url(../img/배경사진.png);
+  background-size: fill;
+  position: relative;
+  overflow: hidden;
+  transition: all 1.5s;
+}
+.hintBox {
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  z-index: 5;
+  background-color: gray;
+  transform: translateY(100%);
+}
+.notice {
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: -1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background-color: rgba(129, 129, 129, 0.3);
+  gap: 20px;
+}
+.noticeBox {
+  width: 300px;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+.noticeYes {
+  cursor: pointer;
+}
+.noticeNo {
+  cursor: pointer;
+}
+.hintNumber {
+  width: 100%;
+  height: 15%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+}
+.hintbtn {
+  height: 100%;
+  color: #ffffff;
+  font-size: 18px;
+  font-weight: 700;
+  padding: 13px 15px;
+  cursor: pointer;
+}
+.hintcontent {
+  width: 100%;
+  height: 85%;
+  font-size: 20px;
+  padding-left: 10px;
+  line-height: 25px;
+}
+#hint1 {
+  position: absolute;
+  top: 15%;
+  left: 0;
+  z-index: 3;
+}
+#hint2 {
+  position: absolute;
+  top: 15%;
+  left: 0;
+  z-index: 2;
+}
+#hint3 {
+  position: absolute;
+  top: 15%;
+  left: 0;
+  z-index: 1;
+}
+.colorCoral {
+  background-color: coral;
+  border: 2px solid brown;
+}
+.colorYellowgreen {
+  background-color: yellowgreen;
+  border: 2px solid brown;
+}
+.colorCornflowerblue {
+  background-color: cornflowerblue;
+  border: 2px solid brown;
+}
+.colorNavy {
+  background-color: navy;
+  border: 2px solid brown;
+}
+#left-bank {
+  width: 25%;
+  height: 23%;
+  position: absolute;
+  top: 45%;
+}
+#right-bank {
+  width: 25%;
+  height: 23%;
+  position: absolute;
+  top: 45%;
+  right: 0px;
+}
+.gamescreen > #river {
+  width: 58%;
+  height: 25%;
+  position: absolute;
+  top: 52%;
+  left: 20%;
+}
+#river > #boat {
+  width: 40%;
+  height: 60%;
+  background-image: url(../img/보트1.png);
+  background-size: cover;
+  position: absolute;
+  top: 11%;
+  left: 4%;
+  padding-left: 15px;
+}
+.Area {
+  width: 100%;
+  height: 50%;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: flex-start;
+}
+.wolf {
+  width: 30px;
+  height: 40px;
+}
+
+.chick {
+  width: 25px;
+  height: 30px;
+}
+
+.mainscreen > .textscreen {
+  width: 100%;
+  height: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-image: url(../img/문제.jpg);
+  background-size: cover;
+}
+#wolfAreaR {
+  width: 105%;
+  padding-left: 5px;
+}
+#chickAreaR {
+  padding-left: 20px;
+}
+.gamescreen > .btnline {
+  display: flex;
+  gap: 5px;
+  position: absolute;
+  top: 88%;
+  left: 57px;
+}
+.btnBox {
+  position: absolute;
+  top: 10px;
+  right: 5px;
+  display: flex;
+  gap: 5px;
+}
+.btn {
+  height: 30px;
+  width: auto;
+  padding: 0px 10px 0px 10px;
+  border: 1px solid #1a1a1a;
+  border-radius: 3px;
+  color: gray;
+  font-weight: 700;
+  cursor: pointer;
+}
+.btn:hover {
+  background-color: rgb(255, 255, 255);
+}
+.gamescreen > .btnline > .btn > img {
+  width: 25px;
+  height: 30px;
+}
+#attempt {
+  width: 70px;
+  position: absolute;
+  top: 25%;
+  border-bottom: 1px solid rgba(165, 42, 42, 0.555);
+  display: flex;
+  justify-content: end;
+  color: red;
+  font-weight: 700;
+  font-size: 18px;
+}

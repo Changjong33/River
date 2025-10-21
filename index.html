@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="CSS/reset.css" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/remixicon@4.7.0/fonts/remixicon.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="CSS/font.css" />
+    <link rel="stylesheet" href="CSS/index.css" />
+    <link rel="stylesheet" href="CSS/media768.css" />
+    <script src="index.js" defer></script>
+  </head>
+  <body>
+    <div class="intro">
+      늑대와 병아리 강 건너기~🐺🐤<button class="startbtn">시작하기</button>
+    </div>
+    <section class="mainscreen">
+      <div class="textscreen"></div>
+      <div class="gamescreen">
+        <div id="notice" class="notice">
+          힌트를 확인하시겠습니까?
+          <div class="noticeBox">
+            <button class="noticeYes">넹</button
+            ><button class="noticeNo">아니요</button>
+          </div>
+        </div>
+        <section class="hintBox">
+          <div class="hintNumber">
+            <div id="hintbtn1" class="hintbtn colorCoral">힌트1</div>
+            <div id="hintbtn2" class="hintbtn colorYellowgreen">힌트2</div>
+            <div id="hintbtn3" class="hintbtn colorCornflowerblue">힌트3</div>
+            <div id="backspace" class="hintbtn colorNavy">뒤로</div>
+          </div>
+          <div id="hint1" class="hintcontent colorCoral">
+            <br />
+            계속해서 뗏목을 움직이다 보면<br />
+            어느샌가 처음과 같은 상태로<br />
+            되돌아와 있지 않은가?<br /><br />
+            일정한 곳에서 계속 처음의 상태로<br />
+            돌아가 버리게 되는 것에 주목하자.<br />
+            그때 조금 다른 방법을 찾아 보면<br />
+            정답을 찾아낼 수 있을 것이다.
+          </div>
+          <div id="hint2" class="hintcontent colorYellowgreen">
+            <br />
+            반드시 갈 때 2마리, 올 때 1마리를<br />
+            태워야 하는 것은 아니다. 올 때 2마리를<br />
+            태우는 방법도 있는 것이다.<br /><br />
+            처음에 늑대를 3마리 전부 옮겨 보자.<br />
+            그리고 1마리씩 병아리와 자리를 바꾼다고<br />
+            생각하면 어떨까?
+          </div>
+          <div id="hint3" class="hintcontent colorCornflowerblue">
+            <br />
+            2번째 힌트를 떠올릴 것. 처음에 늑대를<br />
+            3마리 전부 반대편 기슭으로 옮긴다.<br />
+            그 후에 늑대와 병아리를<br />
+            바꾸어 나가는 것이다.<br />
+            병아리의 수가 늑대의 수보다<br />
+            적어지지 않도록 늑대와 병아리를<br />
+            함께 태워서 이동시키다 보면<br />
+            해낼 수 있을 것이다.
+          </div>
+        </section>
+        <div id="attempt">0</div>
+        <div id="left-bank" class="bank">
+          <div id="wolfAreaL" class="Area">
+            <img id="wolf-0" class="wolf" src="img/늑대.png" alt="" />
+            <img id="wolf-1" class="wolf" src="img/늑대.png" alt="" />
+            <img id="wolf-2" class="wolf" src="img/늑대.png" alt="" />
+          </div>
+          <div id="chickAreaL" class="Area">
+            <img id="chick-3" class="chick" src="img/병아리.png" alt="" />
+            <img id="chick-4" class="chick" src="img/병아리.png" alt="" />
+            <img id="chick-5" class="chick" src="img/병아리.png" alt="" />
+          </div>
+        </div>
+        <div id="river">
+          <div id="boat"></div>
+        </div>
+        <div id="right-bank" class="bank">
+          <div id="wolfAreaR" class="Area"></div>
+          <div id="chickAreaR" class="Area"></div>
+        </div>
+        <div class="btnBox">
+          <button id="hint" class="btn">힌트</button>
+          <button id="resetbtn" class="btn">
+            <i class="ri-loop-right-line"></i>
+          </button>
+        </div>
+        <div class="btnline">
+          <button id="wolfbtn" class="btn">
+            <img src="img/늑대.png" alt="" />
+          </button>
+          <button id="chickbtn" class="btn">
+            <img src="img/병아리.png" alt="" />
+          </button>
+          <button id="boatMovebtn" class="btn impect">뗏목 이동</button>
+          <button id="boatreset" class="btn">뗏목 비우기</button>
+        </div>
+      </div>
+    </section>
+  </body>
+</html>
